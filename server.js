@@ -9,7 +9,7 @@ const app = express();
 app.use(express.json());
 
 const VALID_SIGNATURES = new Set([
-    "85:F7:A5:3C:60:64:6D:AA:B6:B1:CD:F1:E1:0A:BF:E8:A6:93:1B:DE:DB:73:D0:EF:5F:0D:EB:01:92:B7:49:2B"
+    "0E:6B:F1:6C:59:DF:A5:D5:E6:3C:B6:D6:C6:2B:C3:48:6E:3B:0B:E3:51:7E:94:BD:17:4C:1B:FA:70:5E:83:0A"
         .replace(/:/g, "")
         .toLowerCase(),
 ]);
